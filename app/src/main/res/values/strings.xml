@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Music Shelf</string>
+    <string name="widget_label">Music Shelf</string>
+    <string name="widget_description">Browse your saved Spotify albums from the home screen.</string>
+
+    <string name="connect_spotify">Connect Spotify</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="sync_now">Sync now</string>
+    <string name="not_connected">Not connected</string>
+    <string name="connected_as">Connected as %1$s</string>
+    <string name="albums_cached">%1$d albums cached</string>
+    <string name="missing_client_id">No SPOTIFY_CLIENT_ID in local.properties</string>
+
+    <string name="cd_previous_album">Previous album</string>
+    <string name="cd_next_album">Next album</string>
+    <string name="cd_open_album">Open %1$s by %2$s</string>
+</resources>

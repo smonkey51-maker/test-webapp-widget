@@ -1,0 +1,2 @@
+# Spotify PKCE public client id — not a secret, but per-developer config.
+SPOTIFY_CLIENT_ID=
